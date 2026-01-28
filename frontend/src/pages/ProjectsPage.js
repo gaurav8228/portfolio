@@ -13,7 +13,7 @@ function ProjectsPage() {
 
       <div className="row g-4">
         {/* Project 1 */}
-        <div className="col-md-4">
+        <div className="col-md-4 col-sm-12">
           <div className="project-card">
             <img
               src="/media/images/videocall.jpg"
@@ -44,7 +44,7 @@ function ProjectsPage() {
         </div>
 
         {/* Project 2 */}
-        <div className="col-md-4">
+        <div className="col-md-4 col-sm-12">
           <div className="project-card">
             <img
               src="/media/images/trading.jpg"
@@ -75,7 +75,7 @@ function ProjectsPage() {
         </div>
 
         {/* Project 3 */}
-        <div className="col-md-4">
+        <div className="col-md-4 col-sm-12">
           <div className="project-card">
             <img
               src="/media/images/cheetsheet.jpg"

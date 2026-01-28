@@ -4,7 +4,7 @@ function HomePage() {
   return (
     <div className="container ">
       <div className="row align-items-center mt-5 p-5">
-        <div className="col-md-6 mt-5 ">
+        <div className="col-md-6 mt-5 col-sm-12">
           <h1>Hi, I'm Gaurav 👋</h1>
           <h4 className="text-primary mt-3">
             <ReactTyped
@@ -45,7 +45,7 @@ function HomePage() {
             </button>
           </div>
         </div>
-        <div className="col-md-6 p-5 mb-5 ">
+        <div className="col-md-6 p-5 mb-5 col-sm-12">
           <img
             src="/media/images/logo.jpeg"
             alt="Gaurav"
